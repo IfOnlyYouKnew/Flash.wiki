@@ -1,4 +1,5 @@
 ``
+
  private async void installP_Click(object sender, EventArgs e)
         {
             curActivity.Text = " Installing...";
@@ -74,4 +75,5 @@
             catch { MessageBox.Show("Due to restrictions on the OCX, This program cannot delete the file.\nIf you wish to delete the file & ensure Flash can no longer run...\nDownload this software: https://emcosoftware.com/unlock-it \n\nStep One: Head to \"C:\\Windows\\SysWOW64\\Macromed\"\n\nStep Two: Drag Flash.ocx into EMCO Unlock its' Panel\n\nStep Three: Choose Unlock and wait for Unlock.\n\nStep Four: Delete the file.\n\nDone!\n\nThis may not always be required but was for me initially."); }
             
         }
+
 ``
